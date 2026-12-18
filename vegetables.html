@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="10">
+    <title>FreshMart - Vegetables</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f8f4;
+            text-align: center;
+        }
+        .navbar {
+            background-color: #1b5e20;
+            padding: 18px;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 0 20px;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 5px;
+        }
+        .navbar a:hover {
+            background-color: #2e7d32;
+        }
+        .live-tag {
+            color: #d32f2f;
+            font-weight: bold;
+        }
+        /* Product Image Box */
+        .item-box {
+            display: inline-block;
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            margin: 15px;
+            border: 2px solid #c8e6c9;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+        .item-box img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        /* Automatic Price Updation */
+        .price-window {
+            height: 32px;
+            overflow: hidden;
+            background-color: #f1f8e9;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+        .price-slider {
+            animation: autoUpdate 6s infinite;
+        }
+        .rate {
+            height: 32px;
+            line-height: 32px;
+            font-size: 19px;
+            font-weight: bold;
+        }
+        .green { color: #2e7d32; }
+        .red { color: #d32f2f; }
+        .blue { color: #1565c0; }
+
+        @keyframes autoUpdate {
+            0%, 45% { transform: translateY(0px); }
+            50%, 95% { transform: translateY(-32px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="vegetables.html">Vegetables</a>
+        <a href="fruits.html">Fruits</a>
+    </div>
+
+    <h1>🥦 Today's Vegetable Prices</h1>
+    <p class="live-tag">● Auto-Updating Prices Every Few Seconds</p>
+
+    <div class="item-box">
+        <img src="download (1).jpg" alt="Tomato">
+        <h3>Tomato</h3>
+        <div class="price-window">
+            <div class="price-slider">
+                <div class="rate green">Rs. 30 / kg</div>
+                <div class="rate red">Rs. 35 / kg ▲</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="item-box">
+        <img src="images.jpg" alt="Potato">
+        <h3>Potato</h3>
+        <div class="price-window">
+            <div class="price-slider">
+                <div class="rate green">Rs. 40 / kg</div>
+                <div class="rate blue">Rs. 36 / kg ▼</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="item-box">
+        <img src="images (1).jpg" alt="Onion">
+        <h3>Onion</h3>
+        <div class="price-window">
+            <div class="price-slider">
+                <div class="rate green">Rs. 45 / kg</div>
+                <div class="rate red">Rs. 52 / kg ▲</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="item-box">
+        <img src="images (2).jpg" alt="Carrot">
+        <h3>Carrot</h3>
+        <div class="price-window">
+            <div class="price-slider">
+                <div class="rate green">Rs. 60 / kg</div>
+                <div class="rate blue">Rs. 54 / kg ▼</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
